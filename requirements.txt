@@ -1,0 +1,5 @@
+requests
+matplotlib
+xarray
+cfgrib
+ecmwf-opendata
